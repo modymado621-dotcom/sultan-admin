@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062226362154",
+    "project_id": "sultan-restaurant-5e458",
+    "storage_bucket": "sultan-restaurant-5e458.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062226362154:android:c1fdf19f9ba2dde68fa853",
+        "android_client_info": {
+          "package_name": "com.sultan.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUuntbDtOhVwdJ1lxi-FEluLBrscmlP6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
