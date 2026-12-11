@@ -1,0 +1,6 @@
+{
+  "appId": "com.sultan.admin",
+  "appName": "Sultan Admin",
+  "webDir": "www",
+  "server": { "url": "https://modymado621-dotcom.github.io/sultan-app/admin.html", "cleartext": false }
+}
